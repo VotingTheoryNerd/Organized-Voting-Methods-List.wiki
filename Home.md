@@ -1,4 +1,4 @@
-`# Voting Methods - A Comprehensive Organized List
+# Voting Methods - A Comprehensive Organized List
 
 ## This should serve as a quick and easy reference for browsing different types of voting methods.
 
@@ -183,4 +183,3 @@ Feel free to add/suggest voting methods that are missing! And Enjoy!
 				
 				
 				
-`
